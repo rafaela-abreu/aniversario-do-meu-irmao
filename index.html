@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08142f" />
+    <meta name="description" content="Um presente preparado com muito amor para o Cleiton. Toque para abrir e ler sua carta de aniversário." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Feliz aniversário, Cleiton!" />
+    <meta property="og:description" content="Tem um presente especial esperando por você. Abra para descobrir." />
+    <meta property="og:image" content="./public/assets/caixa-presente.png" />
+    <title>Um presente para o Cleiton</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" id="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> um carinho preparado só para você <span class="eyebrow-line"></span></div>
+        <h1 id="page-title">Feliz aniversário,<br /><span>meu irmão!</span></h1>
+        <p class="intro-copy">Tem um presente esperando para ser aberto.<br />Prepare o coração, Cleiton.</p>
+
+        <div class="gift-scene" id="giftScene">
+          <div class="halo" aria-hidden="true"></div>
+          <div class="birthday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="gift-wrap" id="giftWrap">
+            <img class="gift-image" src="./public/assets/caixa-presente.png" alt="Caixa de presente vermelha com um laço dourado, recortada sem fundo" />
+          </div>
+          <div class="gift-shadow" aria-hidden="true"></div>
+        </div>
+
+        <button class="open-button" id="openGift" type="button" aria-describedby="button-hint">
+          <span class="button-icon" aria-hidden="true">♡</span>
+          <span>Abrir presente</span>
+          <span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+        <p class="button-hint" id="button-hint">Toque aqui para descobrir sua surpresa</p>
+        <div class="love-note" aria-hidden="true"><span>feito com</span> <span class="note-heart">♥</span> <span>por Rafaela</span></div>
+      </section>
+
+      <section class="surprise" id="surprise" aria-labelledby="letter-title" hidden>
+        <div class="reveal-confetti" aria-hidden="true"></div>
+        <div class="letter-kicker">uma mensagem do coração</div>
+        <h2 id="letter-title">Para você, <em>Cleiton</em></h2>
+        <p class="letter-intro">Uma carta cheia de amor, lembranças e votos para o seu novo ciclo.</p>
+        <div class="letter-frame">
+          <button class="letter-zoom" id="openLetter" type="button" aria-label="Ampliar a carta para ler">
+            <img class="letter-image" src="./public/assets/carta-cleiton.png" alt="Carta de aniversário para Cleiton, assinada com carinho pela irmã Rafaela" />
+            <span class="zoom-hint"><span aria-hidden="true">⌕</span> Toque na carta para ampliar</span>
+          </button>
+        </div>
+        <div class="audio-card">
+          <div class="audio-icon" aria-hidden="true">♫</div>
+          <div class="audio-copy"><strong>Uma música para acompanhar</strong><span>Roberto Carlos · Como É Grande o Meu Amor por Você</span></div>
+          <audio id="birthdaySong" controls preload="metadata" aria-label="Como É Grande o Meu Amor por Você, de Roberto Carlos">
+            <source src="./public/assets/como-e-grande-o-meu-amor.m4a" type="audio/mp4" />
+            Seu navegador não consegue reproduzir este áudio. Você ainda pode ler a carta.
+          </audio>
+        </div>
+        <p class="closing-note">Que seu dia seja tão especial quanto você. <span>Com todo o meu amor, Rafaela ♥</span></p>
+        <button class="replay-button" id="replay" type="button">↺ <span>Ver a surpresa novamente</span></button>
+      </section>
+
+      <footer>um presente simples, mas cheio de amor <span>♥</span></footer>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Carta de aniversário ampliada" hidden>
+      <button class="lightbox-close" id="closeLetter" type="button" aria-label="Fechar carta ampliada">×</button>
+      <img src="./public/assets/carta-cleiton.png" alt="Carta de aniversário completa para Cleiton" />
+      <p>Toque fora da carta ou pressione Esc para fechar</p>
+    </div>
+  </body>
+</html>
